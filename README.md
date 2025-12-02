@@ -22,8 +22,8 @@ A real-time face detection application using OpenCV's Haar Cascade Classifier wi
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/fannen-prt1/face-recognition.git
-cd face-recognition
+git clone https://github.com/fannen-prt1/simple_face_detection.git
+cd simple_face_detection
 ```
 
 2. **Create a virtual environment**
@@ -52,7 +52,7 @@ pip install -r requirements.txt
 
 Run the interactive web application:
 ```bash
-streamlit run app.py
+streamlit run main.py
 ```
 
 Then open your browser to the URL shown (usually `http://localhost:8501`)
@@ -73,7 +73,7 @@ Make sure to update `image_path` in the file with your own image location (provi
 
 **Live Webcam Detection:**
 ```bash
-python main.py
+python real_time_face_detection.py
 ```
 Update the `url` variable with your IP webcam address before running.
 
@@ -88,14 +88,14 @@ Update the `url` variable with your IP webcam address before running.
 ## 📁 Project Structure
 
 ```
-face-recognition/
+simple_face_detection/
 │
-├── app.py                    # Streamlit web application
-├── main.py                   # Live webcam detection script
-├── img_face_detection.py     # Image detection script with reusable functions
-├── webp_to_jpg.py           # WebP to JPG converter utility
-├── requirements.txt          # Python dependencies
-└── README.md                # This file
+├── main.py                          # Streamlit web application
+├── real_time_face_detection.py      # Live webcam detection script
+├── img_face_detection.py            # Image detection script with reusable functions
+├── webp_to_jpg.py                   # WebP to JPG converter utility
+├── requirements.txt                 # Python dependencies
+└── README.md                        # This file
 ```
 
 ## ⚙️ Configuration
