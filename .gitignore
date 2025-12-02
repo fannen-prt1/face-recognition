@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv
+
+# VS Code
+.vscode/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Images (optional - add your test images here if you don't want to share them)
+*.jpg
+*.jpeg
+*.png
+*.webp
+!sample.jpg
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
